@@ -1,0 +1,25 @@
+this is a sudoku game by eele university team
+
+team members:
+    Omar Mohammed  2200886
+    Nada Mohammed  2200860
+    Donia Mohammed 2200689
+    Jomana Mostafa 2200872
+    Rahma Rabie    2202599
+
+the game dimensions 3*3 grid or box to complete the game you musr be fill the boxes with number y condition the number can't be in
+the same row or column or 3*3 box.
+
+the game have 3 button:
+    Generate: to generate numbers in a few boxes
+    Solve: to solve the game by add missing numbers
+    Clear: to remove all numbers from all boxes
+
+to play you have to click on the box and write a number and once agian the number cant be in the same row or column or 3*3 box,
+and you win when all boxes is filled with numbers.
+
+thank you 
+
+hopy the best;
+    ondjr
+
